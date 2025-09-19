@@ -4,6 +4,7 @@
   "version": "1.0.0",
   "module": "./src/index.ts",
   "type": "module",
+  "author": "Aashish Panchal <aipanchal51@gmail.com>",
   "scripts": {
     "dev": "nodemon src/index.ts",
     "start": "bun dist/main.js",
@@ -35,5 +36,6 @@
     "bun": ">=1",
     "node": ">=20"
   },
+  "license": "MIT",
   "packageManager": "bun@1.2.22"
 }
