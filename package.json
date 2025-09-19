@@ -1,0 +1,39 @@
+{
+  "name": "my-spell",
+  "private": true,
+  "version": "1.0.0",
+  "module": "./src/index.ts",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon src/index.ts",
+    "start": "bun dist/main.js",
+    "build": "bun remove-dist && tsc -p ./tsconfig.build.json",
+    "format": "prettier --write \"**/*.{ts,tsx,md,json}\"",
+    "check-types": "tsc --noEmit",
+    "lint": "eslint \"{src,test}/**/*.ts\" --fix",
+    "remove-dist": "rimraf dist",
+    "build:exe": "bun build --compile ./dist/index.js --outfile myspell"
+  },
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "fast-spell": "^0.1.0",
+    "my-spell": "."
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.32.0",
+    "@types/node": "^24.5.0",
+    "eslint": "9.34.0",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-only-warn": "^1.1.0",
+    "globals": "^16.3.0",
+    "prettier": "^3.6.2",
+    "rimraf": "^6.0.1",
+    "typescript": "^5.9.2",
+    "typescript-eslint": "^8.39.0"
+  },
+  "engines": {
+    "bun": ">=1",
+    "node": ">=20"
+  },
+  "packageManager": "bun@1.2.22"
+}
